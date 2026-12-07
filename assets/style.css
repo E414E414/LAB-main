@@ -382,7 +382,7 @@ section[id]{ scroll-margin-top:88px; }
 .tl-item{ display:grid; grid-template-columns:130px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--line); }
 .tl-item:first-child{ border-top:none; }
 .tl-links{gap:12px;;}
-.tl-link{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border: 1px solid rgba(100, 160, 210, 0.4);border-radius: 8px;color: #4b91c5;background: rgba(100, 160, 210, 0.08);font-size:10px;font-weight: 600;text-decoration: none;transition: all 0.25s ease;}
+.tl-link{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border: 1px solid rgba(100, 160, 210, 0.4);border-radius: 8px;color: #4b91c5;background: rgba(100, 160, 210, 0.08);font-size:12x;font-weight: 600;text-decoration: none;transition: all 0.25s ease;}
 .tl-date{ font-family:var(--mono); font-size:13px; color:var(--teal-deep); padding-top:2px; }
 .tl-body h4{ margin:0 0 6px; font-size:16px; font-weight:700; }
 .tl-body p{ margin:0 0 8px; font-size:14.5px; color:var(--ink-soft); }
