@@ -58,6 +58,41 @@
     <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
 		<div class="media-card" onclick="openModal('modal-ktv2026')">
 		  <div class="media-thumb">
+			<img src="images/photo/CIIE2026_1.jpg" alt="activities-9">
+		  </div>
+		  <div class="media-body">
+			<span class="n">2026.10.15</span>
+			<h4>Laboratory Beginning-of-Term Party Enjoy Warmth</h4>
+			<p>Singing Activity for Taiwanese and Japanese Exchange Students at the Beginning-of-Term.</p>
+		  </div>
+		</div>
+
+		<!-- 詳情與更多照片的彈窗 (Modal) -->
+		<dialog id="modal-ktv2026" class="activity-modal">
+		  <div class="modal-content">
+			<!-- 關閉按鈕 -->
+			<button class="modal-close" onclick="closeModal('modal-ktv2026')">&times;</button>
+			
+			<span class="n">2026.11.13-14</span>
+			<h2>CIIE 2026</h2>
+			
+			<!-- 詳細文字說明 -->
+			<div class="modal-description">
+        <p>Singing Activity for Taiwanese and Japanese Exchange Students at the Beginning-of-Term.</p>
+			</div>
+
+			<!-- 原相片集區塊：為圖片加入點擊事件與索引 -->
+			<div class="modal-gallery">
+			  <img src="images/photo/CIIE2026_1.jpg" alt="" onclick="openLightbox(0,this)">
+			  <img src="images/photo/CIIE2026_2.jpg" alt="" onclick="openLightbox(1,this)">
+			  <img src="images/photo/CIIE2026_3.jpg" alt="" onclick="openLightbox(2,this)">
+			  <img src="images/photo/CIIE2026_4.jpg" alt="" onclick="openLightbox(3,this)">
+			</div>
+		</dialog>    
+
+    <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
+		<div class="media-card" onclick="openModal('modal-ktv2026')">
+		  <div class="media-thumb">
 			<img src="images/photo/實驗室期初聚會20261015(1).jpg" alt="activities-9">
 		  </div>
 		  <div class="media-body">
