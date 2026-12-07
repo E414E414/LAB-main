@@ -55,37 +55,14 @@
       <h2 class="section-title" id="activities-title" style="position:absolute;left:-9999px;">Activity List</h2>
       <div class="card-grid">
 	  
-    <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
-		<div class="media-card" onclick="openModal('modal-apiems2026')">
-		  <div class="media-thumb">
-			<img src="images/photo/APIEMS2026.jpg" alt="activities-9">
-		  </div>
-		  <div class="media-body">
-			<span class="n">2026.11.29-12.02</span>
-			<h4>26th Asia-Pacific Industrial Engineering and Management Systems Conference (BPEX)</h4>
-			<p>A doctoral student from the laboratory presented the latest research findings, and attendees engaged in academic exchange.</p>
-		  </div>
-		</div>
-
-		<!-- 詳情與更多照片的彈窗 (Modal) -->
-		<dialog id="modal-apiems2026" class="activity-modal">
-		  <div class="modal-content">
-			<!-- 關閉按鈕 -->
-			<button class="modal-close" onclick="closeModal('modal-apiems2026')">&times;</button>
-			
-			<span class="n">2026.11.29-12.02</span>
-			<h2>26th Asia-Pacific Industrial Engineering and Management Systems Conference (BPEX)</h2>
-			
-			<!-- 詳細文字說明 -->
-			<div class="modal-description">
-        <p>A doctoral student from the laboratory presented the latest research findings, and attendees engaged in academic exchange.</p>
-			</div>
-
-			<!-- 原相片集區塊：為圖片加入點擊事件與索引 -->
-			<div class="modal-gallery">
-			  <img src="images/photo/APIEMS2026.jpg" alt="" onclick="openLightbox(0,this)">
-			</div>
-		</dialog>
+    <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/APIEMS2026.jpg" alt="activities-5"></div>
+        <div class="media-body">
+          <span class="n">2026.11.29-12.02</span>
+          <h4>26th Asia-Pacific Industrial Engineering and Management Systems Conference (BPEX)</h4>
+		    	<p>A doctoral student from the laboratory presented the latest research findings, and attendees engaged in academic exchange.</p>
+        </div>
+    </div>
 
     <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
 		<div class="media-card" onclick="openModal('modal-snu2026')">
@@ -285,71 +262,71 @@
       <button class="lightbox-next" onclick="changeImage(1, event)">&#10095;</button>
     </dialog>
 	  
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/2026第33屆中華民國人因工程學會年會.jpg" alt="activities-1"></div>
-          <div class="media-body">
-            <span class="n">2026.03</span>
-            <h4>33rd Annual Conference of the Ergonomics Society of Taiwan (Chung Yuan Christian University)</h4>
-            <p>Shared research methods and preliminary results with peer labs and presented findings.</p>
-          </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/2026第33屆中華民國人因工程學會年會.jpg" alt="activities-1"></div>
+        <div class="media-body">
+          <span class="n">2026.03</span>
+          <h4>33rd Annual Conference of the Ergonomics Society of Taiwan (Chung Yuan Christian University)</h4>
+          <p>Shared research methods and preliminary results with peer labs and presented findings.</p>
         </div>
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/20260319王惠嘉教授演講.jpg" alt="activities-2"></div>
-          <div class="media-body">
-            <span class="n">2026.03</span>
-            <h4>Guest Talk by Prof. Hui-Chia Wang, National Cheng Kung University</h4>
-            <p>A group photo with faculty after an inspiring academic talk.</p>
-          </div>
+    </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/20260319王惠嘉教授演講.jpg" alt="activities-2"></div>
+        <div class="media-body">
+          <span class="n">2026.03</span>
+          <h4>Guest Talk by Prof. Hui-Chia Wang, National Cheng Kung University</h4>
+          <p>A group photo with faculty after an inspiring academic talk.</p>
         </div>
+    </div>
 		<div class="media-card">
-          <div class="media-thumb"><img src="images/photo/實驗室期末聚餐-饗麻饗辣0108.jpg" alt="activities-3"></div>
-          <div class="media-body">
-            <span class="n">2026.01</span>
-            <h4>Laboratory end-of-term dinner Enjoy Hot</h4>
-            <p>Group photo of teachers and students, and a final dinner in the lab.</p>
-          </div>
+        <div class="media-thumb"><img src="images/photo/實驗室期末聚餐-饗麻饗辣0108.jpg" alt="activities-3"></div>
+        <div class="media-body">
+          <span class="n">2026.01</span>
+          <h4>Laboratory end-of-term dinner Enjoy Hot</h4>
+          <p>Group photo of teachers and students, and a final dinner in the lab.</p>
         </div>
+    </div>
 		<div class="media-card">
-          <div class="media-thumb"><img src="images/photo/實驗室期末聚會20251203.jpg" alt="activities-4"></div>
-          <div class="media-body">
-            <span class="n">2025.12</span>
-            <h4>Laboratory End-of-Term Party Enjoy Warmth</h4>
-            <p>A group photo of teachers and students; a singing contest at the end of the semester in the lab.</p>
-          </div>
+        <div class="media-thumb"><img src="images/photo/實驗室期末聚會20251203.jpg" alt="activities-4"></div>
+        <div class="media-body">
+          <span class="n">2025.12</span>
+          <h4>Laboratory End-of-Term Party Enjoy Warmth</h4>
+          <p>A group photo of teachers and students; a singing contest at the end of the semester in the lab.</p>
         </div>
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/JES66日本人因研討會.png" alt="activities-5"></div>
-          <div class="media-body">
-            <span class="n">2025.05</span>
-            <h4>66th Annual Conference of the Japan Ergonomics Society</h4>
-            <p>Presented research in Fukuoka, Japan, exchanging the latest ergonomics methods with international scholars face to face.</p>
-          </div>
+    </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/JES66日本人因研討會.png" alt="activities-5"></div>
+        <div class="media-body">
+          <span class="n">2025.05</span>
+          <h4>66th Annual Conference of the Japan Ergonomics Society</h4>
+          <p>Presented research in Fukuoka, Japan, exchanging the latest ergonomics methods with international scholars face to face.</p>
         </div>
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/2025中國工業工程學會年會暨學術研討會.jpg" alt="activities-6"></div>
-          <div class="media-body">
-            <span class="n">2025.11</span>
-            <h4>2025 Annual Conference of the Chinese Institute of Industrial Engineers</h4>
-            <p>Shared research methods and preliminary results with peer labs and presented findings.</p>
-          </div>
+    </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/2025中國工業工程學會年會暨學術研討會.jpg" alt="activities-6"></div>
+        <div class="media-body">
+          <span class="n">2025.11</span>
+          <h4>2025 Annual Conference of the Chinese Institute of Industrial Engineers</h4>
+          <p>Shared research methods and preliminary results with peer labs and presented findings.</p>
         </div>
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/第32屆中華民國人因工程學會年會-1.png" alt="activities-7"></div>
-          <div class="media-body">
-            <span class="n">2025.03</span>
-            <h4>32nd Annual Conference of the Ergonomics Society of Taiwan (NFU)</h4>
-            <p>Shared research methods and preliminary results with peer labs and gave a poster presentation.</p>
-          </div>
+    </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/第32屆中華民國人因工程學會年會-1.png" alt="activities-7"></div>
+        <div class="media-body">
+          <span class="n">2025.03</span>
+          <h4>32nd Annual Conference of the Ergonomics Society of Taiwan (NFU)</h4>
+          <p>Shared research methods and preliminary results with peer labs and gave a poster presentation.</p>
         </div>
-	    <div class="media-card">
-          <div class="media-thumb"><img src="images/photo/20240111擔任亞洲人因工程與設計協會副理事長.jpg" alt="activities-8"></div>
-          <div class="media-body">
-            <span class="n">2024.01</span>
-            <h4>Notable Achievement</h4>
-            <p>Congratulations! Prof. Kuo-Wei Su was elected Vice-President of the Asian Council on Ergonomics and Design.</p>
-          </div>
+    </div>
+	  <div class="media-card">
+        <div class="media-thumb"><img src="images/photo/20240111擔任亞洲人因工程與設計協會副理事長.jpg" alt="activities-8"></div>
+        <div class="media-body">
+          <span class="n">2024.01</span>
+          <h4>Notable Achievement</h4>
+          <p>Congratulations! Prof. Kuo-Wei Su was elected Vice-President of the Asian Council on Ergonomics and Design.</p>
         </div>
-      </div>
+    </div>
+    </div>
     </div>
   </section>
 
