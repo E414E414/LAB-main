@@ -381,6 +381,8 @@ section[id]{ scroll-margin-top:88px; }
 .timeline{ display:grid; gap:0; }
 .tl-item{ display:grid; grid-template-columns:130px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--line); }
 .tl-item:first-child{ border-top:none; }
+.tl-links{gap:8px;}
+.tl-link{padding:7px 12px;font-size:12px;}
 .tl-date{ font-family:var(--mono); font-size:13px; color:var(--teal-deep); padding-top:2px; }
 .tl-body h4{ margin:0 0 6px; font-size:16px; font-weight:700; }
 .tl-body p{ margin:0 0 8px; font-size:14.5px; color:var(--ink-soft); }
