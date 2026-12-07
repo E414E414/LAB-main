@@ -58,6 +58,38 @@
     <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
 		<div class="media-card" onclick="openModal('modal-ktv2026')">
 		  <div class="media-thumb">
+			<img src="images/photo/APIEMS2026.jpg" alt="activities-9">
+		  </div>
+		  <div class="media-body">
+			<span class="n">2026.11.29-12.02</span>
+			<h4>26th Asia-Pacific Industrial Engineering and Management Systems Conference (BPEX)</h4>
+			<p>A doctoral student from the laboratory presented the latest research findings, and attendees engaged in academic exchange.</p>
+		  </div>
+		</div>
+
+		<!-- 詳情與更多照片的彈窗 (Modal) -->
+		<dialog id="modal-ktv2026" class="activity-modal">
+		  <div class="modal-content">
+			<!-- 關閉按鈕 -->
+			<button class="modal-close" onclick="closeModal('modal-ktv2026')">&times;</button>
+			
+			<span class="n">2026.11.29-12.02</span>
+			<h2>26th Asia-Pacific Industrial Engineering and Management Systems Conference (BPEX)</h2>
+			
+			<!-- 詳細文字說明 -->
+			<div class="modal-description">
+        <p>A doctoral student from the laboratory presented the latest research findings, and attendees engaged in academic exchange.</p>
+			</div>
+
+			<!-- 原相片集區塊：為圖片加入點擊事件與索引 -->
+			<div class="modal-gallery">
+			  <img src="images/photo/APIEMS2026.jpg" alt="" onclick="openLightbox(0,this)">
+			</div>
+		</dialog>
+
+    <!-- 原有的活動卡片（加入 onclick 打開彈窗） -->
+		<div class="media-card" onclick="openModal('modal-ktv2026')">
+		  <div class="media-thumb">
 			<img src="images/photo/CIIE2026_1.jpg" alt="activities-9">
 		  </div>
 		  <div class="media-body">
